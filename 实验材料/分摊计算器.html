@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>分摊计算器 · 第 40 章</title>
+<style>
+*{box-sizing:border-box}body{max-width:680px;padding:9vh 22px 80px;margin:auto;color:#12334a;background:#f6f6ef;font:17px/1.7 "PingFang SC","Microsoft YaHei",sans-serif}h1{margin:.3em 0 0;letter-spacing:.02em}small,b{font-weight:600;color:#116965}p{margin:.35em 0 1.3em}form{display:flex;gap:16px;flex-wrap:wrap;align-items:end}label{flex:1;min-width:110px}input,button{font:inherit;display:block;border-radius:7px;border:1px solid #bdcecc;padding:9px 14px}input{margin-top:6px;background:#fff;width:100%;color:inherit}button{cursor:pointer;background:#14625e;color:white;border-color:transparent}#out{margin:25px 0 30px;padding:18px 24px;background:white;border-radius:10px;font-variant-numeric:tabular-nums}#out div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #d0dede}#out strong{display:block;margin-top:14px}#out.error{color:#b33d1c}#test{background:none;color:#176964;border-color:#176964}#status{white-space:pre-wrap;font-size:15px;margin-top:16px}</style>
+<small>从零读懂 AI　/　第 40 章</small><h1>分摊计算器</h1><p>先平均分，再从第一人起依次分配余下的每一分钱。这里只计算金额，不会发起付款。</p>
+<form><label>总金额（元）<input id="amt" inputmode="decimal" value="100.00"></label><label>人数（1 至 100）<input id="count" inputmode="numeric" value="3"></label><button>计算分摊</button></form>
+<section id="out" aria-live="polite"></section><button id="test">运行书中自检</button><div id="status" aria-live="polite"></div>
+<script>
+function splitAmount(s,k){
+  s=s.trim();k=k.trim();
+  if(!s)throw Error('请填写金额。')
+  if(s.startsWith('-'))throw Error('金额不能为负数。')
+  if(/^\d+\.\d{3,}$/.test(s))throw Error('金额最多保留两位小数。')
+  if(!/^\d+(?:\.\d{1,2})?$/.test(s))throw Error('金额请用普通十进制数字，如 12.30，不能用科学计数法。')
+  const [whole,fraction='']=s.split('.')
+  const total=Number(whole)*100+Number(fraction.padEnd(2,'0'))
+  if(total>99999999)throw Error('金额不能超过 999999.99 元。')
+  const n=Number(k)
+  if(!/^\d+$/.test(k)||n<1||n>100)throw Error('请填 1 至 100 之间的整数人数。')
+  const base = Math.floor(total / n)
+  const extra = total % n
+  const shares = Array.from({length: n}, (_, i) =>
+    base + (i < extra ? 1 : 0)
+  )
+  return shares
+}
+const $=id=>document.getElementById(id),money=t=>Math.floor(t/100)+'.'+String(t%100).padStart(2,'0')
+function show(e){
+  if(e)e.preventDefault()
+  const out=$('out');out.textContent='';out.className=''
+  try{
+    const s=splitAmount($('amt').value,$('count').value)
+    out.innerHTML=s.map((t,i)=>'<div>第 '+(i+1)+' 人<b>'+money(t)+' 元</b></div>').join('')+'<strong>合计 '+money(s.reduce((a,b)=>a+b,0))+' 元</strong>'
+  }catch(error){out.className='error';out.textContent=error.message}
+}
+document.querySelector('form').onsubmit=show;show()
+for(const i of ['amt','count'])$(i).oninput=()=>{$('out').textContent='请按计算分摊更新结果。';$('out').className=''}
+$('test').onclick=()=>{
+ const cases=[['100','3',[3334,3333,3333]],['10.00','6',[167,167,167,167,166,166]],['0.02','5',[1,1,0,0,0]],['0.29','1',[29]],['2.345','2',null],['999999.99','100',[...Array(99).fill(1000000),999999]],['0','2',[0,0]],['1e3','1',null],['.5','2',null],['12.','3',null],['-1','3',null],['','1',null],['10','0',null],['11','101',null],['1000000','1',null],[' 12.3 ','3',[410,410,410]],['6','3',[200,200,200]],['8.01','4',[201,200,200,200]]]
+ let success=0,log=[]
+ for(const [s,n,want] of cases){let got=null;try{got=splitAmount(s,n)}catch{}
+  const ok=JSON.stringify(got)===JSON.stringify(want);if(ok)success++
+  log.push((ok?'通过':'未通过')+'　金额 '+(s||'空白')+'　人数 '+n+'　预期'+(want?'正常计算':'拒绝输入'))}
+ $('status').textContent='自检通过 '+success+' / '+cases.length+'\n'+log.join('\n')
+}
+</script></html>

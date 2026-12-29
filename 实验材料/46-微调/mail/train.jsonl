@@ -1,0 +1,9 @@
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。我带两本完好纸质书"}, {"role": "assistant", "content": "A"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。只有一本缺页的书"}, {"role": "assistant", "content": "A"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。旧杂志能换吗"}, {"role": "assistant", "content": "A"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。我带点书来行吗"}, {"role": "assistant", "content": "B"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。有两本，书况还没看"}, {"role": "assistant", "content": "B"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。我们合计五本，没分好"}, {"role": "assistant", "content": "B"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。我需要无障碍入口"}, {"role": "assistant", "content": "C"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。大门被临时封了"}, {"role": "assistant", "content": "C"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。今天入口又改了吗"}, {"role": "assistant", "content": "C"}]}

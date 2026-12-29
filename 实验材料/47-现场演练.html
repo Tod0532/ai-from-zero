@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10283e">
+<title>书展现场演练 · 从零读懂 AI 第 47 章</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%}
+body{font:16px/1.5 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#10283e;background:#10283e;height:100vh;height:100dvh;display:flex;flex-direction:column;padding:max(8px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+header,footer{color:#fff;width:min(100%,960px);align-self:center}
+header{display:flex;justify-content:space-between;align-items:center;padding:0 1px 8px;gap:8px}
+header b{font-size:clamp(16px,3vw,20px);letter-spacing:.05em}
+header small{font-weight:normal;color:#9adcd2;margin-left:.7em;letter-spacing:0;font-size:14px}
+button{font:inherit;color:inherit;border:1px solid #71899c;background:transparent;border-radius:9px;min-height:44px;padding:5px 16px;cursor:pointer;touch-action:manipulation}
+button:hover{border-color:#eef8ff}
+button:focus-visible{outline:3px solid #ffbb80;outline-offset:2px}
+button:active{transform:translateY(1px)}
+button[aria-pressed=true]{border-color:#97e1d3;background:#97e1d3;color:#10283e;font-weight:700}
+main{background:white;color:#071e2e;min-height:0;flex:1;width:min(100%,1120px);margin:auto;container-type:size;border-radius:10px;touch-action:pan-y pinch-zoom;overflow:hidden;display:flex;justify-content:center;align-items:stretch}
+article{display:none;align-items:center;justify-content:center;flex-direction:column;gap:.96em;text-align:center;font-weight:600;white-space:nowrap;font-size:6vw;font-size:min(7.15cqw,6.65cqh);line-height:1.45;letter-spacing:0;font-variant-numeric:tabular-nums}
+article.live{display:flex}
+article:nth-child(1){--accent:#006157}
+article:nth-child(2){--accent:#a03716}
+article:nth-child(3){--accent:#183d72}
+article svg{width:3.5em;height:3.5em;flex:none;stroke:var(--accent);stroke-width:7;fill:none;stroke-linejoin:round}
+h1,p{margin:0}
+h1{font-size:1.12em;line-height:1.35;color:var(--accent)}
+article p+p{margin-top:.68em}
+article span{display:block}
+article strong{font-size:1.14em;font-weight:800}
+article i{font-style:normal}
+footer{padding-top:10px}
+nav{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:8px}
+nav button{font-size:16px;white-space:nowrap}
+footer p{color:#c7d9e6;font-size:13px;text-align:center;padding:8px 0 0}
+body.show{background:#fff;padding:max(4px,env(safe-area-inset-top)) max(4px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(4px,env(safe-area-inset-left))}
+body.show header, body.show footer{display:none}
+body.show main{width:100%;border-radius:0;cursor:pointer}
+@container (aspect-ratio > 11/8) {
+ article{flex-direction:row;gap:1.7em;font-size:min(4.75cqw,10.3cqh);text-align:left}
+ article svg{width:4.85em;height:4.85em}
+}
+@media(max-width:530px){
+ nav button,header button{font-size:15px;padding:4px 9px}
+ header small{font-size:12px}
+ nav{gap:5px}
+ footer p{font-size:12px}
+}
+@media(max-width:380px){header small{display:none} nav button{font-size:14px;padding:4px 6px}}
+@media(max-height:420px){header small,footer p{display:none}footer{padding-top:5px}header{padding-bottom:5px}header button,nav button{min-height:34px;padding:2px 12px;font-size:14px}}
+@page{size:A4 portrait;margin:15mm}
+@media print{
+ html,body,body.show,main,body.show main{display:block;margin:0;padding:0;width:auto;height:auto;background:white;overflow:visible;container-type:normal}
+ header,footer{display:none}
+ article,article.live{display:flex;break-after:page;break-inside:avoid;flex-direction:column;height:258mm;gap:14mm;font-size:35pt;text-align:center;line-height:1.5;color:black}
+ article:last-child{break-after:auto}
+ article svg{height:47mm;width:47mm;stroke:black}
+ h1{color:black}
+}
+</style>
+</head>
+<body>
+<header><b>书展现场演练<small>第 47 章</small></b><button id="print">打印三张</button></header>
+<main aria-label="书展告示" aria-live="polite">
+<article class="live">
+<svg viewBox="0 0 100 100" role="img" aria-label="三角形"><polygon points="50,7 96,89 4,89"/></svg>
+<div><h1>书展今日总表。</h1>
+<p><span>线装体验，</span><span><strong>15:20</strong> 开始，<strong>A06</strong> 桌。</span></p>
+<p><span>烫印体验，</span><span><strong>15:40</strong> 开始，<strong>B08</strong> 桌。</span></p></div>
+</article>
+<article>
+<svg viewBox="0 0 100 100" role="img" aria-label="圆形"><circle cx="50" cy="50" r="44"/></svg>
+<div><h1>14:50 主办方更正。</h1>
+<p><span>仅线装体验移至 <strong>B06</strong> 桌，</span><span>开场时间不变。</span></p>
+<p><strong>15:10</strong> 停止签到。</p></div>
+</article>
+<article>
+<svg viewBox="0 0 100 100" role="img" aria-label="方框"><rect x="7" y="7" width="86" height="86"/></svg>
+<div><h1>B06 桌。</h1>
+<p><strong>线装体验签到处。</strong></p>
+<p>请出示预约凭证。</p>
+<p>本桌不办理现场报名。</p></div>
+</article>
+</main>
+<footer>
+<nav aria-label="选择告示">
+<button data-no="0" aria-pressed="true">第一张</button>
+<button data-no="1" aria-pressed="false">第二张</button>
+<button data-no="2" aria-pressed="false">第三张</button>
+<button id="show">全屏展示</button>
+</nav>
+<p>只有一部手机？全屏后左右滑动，逐张截图。轻点卡片退出。</p>
+</footer>
+<script>
+const pages=[...document.querySelectorAll("article")]
+const choices=[...document.querySelectorAll("[data-no]")]
+const main=document.querySelector("main")
+const show=document.querySelector("#show")
+let n=0, start=null, blockClick=false
+function select(i){
+ n=(i+pages.length)%pages.length
+ pages.forEach((p,j)=>p.classList.toggle("live",j===n))
+ choices.forEach((button,j)=>button.setAttribute("aria-pressed",String(j===n)))
+}
+choices.forEach((b,i)=>b.onclick=()=>select(i))
+document.querySelector("#print").onclick=()=>window.print()
+const active=()=>document.body.classList.contains("show")
+show.onclick=async()=>{
+ document.body.classList.add("show")
+ try{if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen()}catch(e){}
+}
+function end(){
+ document.body.classList.remove("show")
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+ show.focus()
+}
+document.addEventListener("fullscreenchange",()=>{
+ if(!document.fullscreenElement&&active())end()
+})
+main.addEventListener("touchstart",e=>{
+ blockClick=false
+ start=e.touches.length===1?e.touches[0]:null
+},{passive:true})
+main.addEventListener("touchend",e=>{
+ if(!start||!e.changedTouches.length)return
+ const t=e.changedTouches[0],dx=t.clientX-start.clientX,dy=t.clientY-start.clientY
+ start=null
+ if(Math.abs(dx)>35&&Math.abs(dx)>Math.abs(dy)){
+   blockClick=true
+   select(n+(dx<0?1:-1))
+ }
+},{passive:true})
+main.addEventListener("click",()=>{if(active()&&!blockClick)end();blockClick=false})
+document.addEventListener("keydown",e=>{
+ if(e.key==="ArrowRight"||e.key==="ArrowDown"){select(n+1);e.preventDefault()}
+ if(e.key==="ArrowLeft"||e.key==="ArrowUp"){select(n-1);e.preventDefault()}
+ if(e.key==="Escape"&&active())end()
+ if("123".includes(e.key)&&e.key.length===1)select(Number(e.key)-1)
+})
+</script>
+</body></html>

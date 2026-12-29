@@ -1,0 +1,333 @@
+﻿所在章节,文内链接名称,原文地址
+第 1 章,DeepSeek 网页版,https://chat.deepseek.com/
+第 1 章,千问,https://www.qianwen.com/
+第 1 章,豆包,https://www.doubao.com/
+第 1 章,深度求索官网,https://www.deepseek.com/
+第 1 章,达特茅斯研究提案原文,https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html
+第 1 章,Google 机器学习导论,https://developers.google.com/machine-learning/intro-to-ml/what-is-ml
+第 1 章,关于少样本学习的原始研究,https://arxiv.org/abs/2005.14165
+第 2 章,数据集说明书研究,https://arxiv.org/abs/1803.09010
+第 2 章,Google 监督学习导论,https://developers.google.com/machine-learning/intro-to-ml/supervised
+第 2 章,Google 聚类导论,https://developers.google.com/machine-learning/clustering/overview
+第 2 章,scikit-learn 的 K 均值说明,https://scikit-learn.org/stable/modules/clustering.html#k-means
+第 2 章,BERT 论文,https://arxiv.org/abs/1810.04805
+第 2 章,强化学习基本概念,https://spinningup.openai.com/en/latest/spinningup/rl_intro.html
+第 3 章,Google 对常用损失的比较,https://developers.google.com/machine-learning/crash-course/linear-regression/loss
+第 3 章,梯度下降的计算步骤,https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent
+第 3 章,学习率与训练稳定性,https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters
+第 3 章,数值特征的尺度与训练,https://developers.google.com/machine-learning/crash-course/numerical-data/normalization
+第 3 章,WPS 的单元格引用说明,https://www.wps.cn/learning/room/d/317006
+第 4 章,逻辑回归与 S 形曲线,https://developers.google.com/machine-learning/crash-course/logistic-regression/sigmoid-function
+第 4 章,scikit-learn 概率校准说明,https://scikit-learn.org/stable/modules/calibration.html
+第 4 章,分类指标定义与计算,https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall
+第 4 章,scikit-learn 关于数据泄漏的示例,https://scikit-learn.org/stable/common_pitfalls.html
+第 4 章,Google 关于过拟合的讲解,https://developers.google.com/machine-learning/crash-course/overfitting/overfitting
+第 5 章,《深度学习》第 6 章中的异或问题,https://www.deeplearningbook.org/contents/mlp.html
+第 5 章,Google 对激活函数的图解,https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions
+第 5 章,PyTorch 自动求导教程,https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html
+第 5 章,反向传播的历史与发展,https://www.deeplearningbook.org/contents/mlp.html
+第 6 章,《深度学习》第 9 章,https://www.deeplearningbook.org/contents/convnets.html
+第 6 章,2012 年的图像分类论文,https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
+第 6 章,AlexNet 论文第 3.4 节,https://www.cs.toronto.edu/~hinton/absps/imagenet.pdf
+第 6 章,《深度学习》第 10 章中的门控循环网络,https://www.deeplearningbook.org/contents/rnn.html
+第 6 章,神经机器翻译与对齐研究,https://arxiv.org/abs/1409.0473
+第 6 章,Transformer 原始论文,https://arxiv.org/abs/1706.03762
+第 7 章,斯坦福语言处理教材中的平滑方法,https://web.stanford.edu/~jurafsky/slp3/3.pdf
+第 7 章,Sennrich 等的子词研究,https://arxiv.org/abs/1508.07909
+第 7 章,UTF-8 编码标准,https://www.rfc-editor.org/rfc/rfc3629.html
+第 7 章,GPT-3 论文中的自回归语言模型,https://arxiv.org/abs/2005.14165
+第 7 章,Hugging Face 对困惑度与上下文的说明,https://huggingface.co/docs/transformers/perplexity
+第 7 章,Holtzman 等的核采样研究,https://arxiv.org/abs/1904.09751
+第 8 章,Mikolov 等的词向量研究,https://arxiv.org/abs/1301.3781
+第 8 章,BERT 原始论文,https://arxiv.org/abs/1810.04805
+第 8 章,Sentence-BERT,https://arxiv.org/abs/1908.10084
+第 8 章,SimCSE,https://arxiv.org/abs/2104.08821
+第 8 章,分层图搜索原始论文,https://arxiv.org/abs/1603.09320
+第 9 章,Vaswani 等的原始论文,https://arxiv.org/abs/1706.03762
+第 9 章,《深度学习》第 4 章的数值计算,https://www.deeplearningbook.org/contents/numerical.html
+第 9 章,RoFormer 论文,https://arxiv.org/abs/2104.09864
+第 9 章,对 GPT-2 注意力的分析,https://arxiv.org/abs/1906.04284
+第 9 章,层归一化论文,https://arxiv.org/abs/1607.06450
+第 10 章,Lee 等的训练语料去重实验,https://arxiv.org/abs/2107.06499
+第 10 章,Adam 原始论文,https://arxiv.org/abs/1412.6980
+第 10 章,Kaplan 等对计算量的估算,https://arxiv.org/pdf/2001.08361
+第 10 章,Hoffmann 等的计算预算研究,https://arxiv.org/abs/2203.15556
+第 10 章,Switch Transformer 的路由与负载研究,https://arxiv.org/abs/2101.03961
+第 10 章,DeepSeek-V3 技术报告,https://arxiv.org/abs/2412.19437
+第 11 章,InstructGPT 论文,https://arxiv.org/abs/2203.02155
+第 11 章,Rafailov 等的 DPO 论文,https://arxiv.org/abs/2305.18290
+第 11 章,Hu 等的 LoRA 研究,https://arxiv.org/abs/2106.09685
+第 11 章,Hinton 等的知识蒸馏研究,https://arxiv.org/abs/1503.02531
+第 12 章,DeepSeekMath 原始论文,https://arxiv.org/abs/2402.03300
+第 12 章,DeepSeek-R1 技术报告,https://arxiv.org/html/2501.12948v1
+第 12 章,过程监督与结果监督的实验,https://arxiv.org/abs/2305.20050
+第 12 章,训练数学题验证器的研究,https://arxiv.org/abs/2110.14168
+第 12 章,Snell 等的推理时计算研究,https://arxiv.org/abs/2408.03314
+第 12 章,自洽性推理研究,https://arxiv.org/abs/2203.11171
+第 13 章,视觉 Transformer 原论文,https://arxiv.org/abs/2010.11929
+第 13 章,LLaVA 的视觉指令微调,https://arxiv.org/abs/2304.08485
+第 13 章,CLIP 原始研究,https://arxiv.org/abs/2103.00020
+第 13 章,Qwen2-VL 的动态分辨率与位置编码,https://arxiv.org/abs/2409.12191
+第 13 章,Whisper 论文第 2 节,https://arxiv.org/pdf/2212.04356
+第 14 章,去噪扩散概率模型,https://arxiv.org/abs/2006.11239
+第 14 章,潜在扩散模型,https://arxiv.org/abs/2112.10752
+第 14 章,无分类器引导研究,https://arxiv.org/abs/2207.12598
+第 14 章,流匹配原论文,https://arxiv.org/abs/2210.02747
+第 14 章,视频扩散模型,https://arxiv.org/abs/2204.03458
+第 15 章,少样本学习研究,https://arxiv.org/abs/2005.14165
+第 15 章,少样本提示的顺序与偏差实验,https://arxiv.org/abs/2102.09690
+第 15 章,JSON Schema 对象说明,https://json-schema.org/understanding-json-schema/reference/object
+第 15 章,长上下文位置实验,https://arxiv.org/abs/2307.03172
+第 15 章,MemGPT 的分层记忆实验,https://arxiv.org/abs/2310.08560
+第 16 章,RAG 原论文,https://arxiv.org/abs/2005.11401
+第 16 章,BM25 的词频与长度设置,https://www.elastic.co/docs/reference/elasticsearch/index-settings/similarity
+第 16 章,稠密段落检索研究,https://arxiv.org/abs/2004.04906
+第 16 章,RRF 计算说明,https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion
+第 16 章,检索式改写研究,https://arxiv.org/abs/2305.14283
+第 16 章,检索与重排示例,https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html
+第 17 章,PostgreSQL 事务说明,https://www.postgresql.org/docs/current/tutorial-transactions.html
+第 17 章,行级锁说明,https://www.postgresql.org/docs/current/explicit-locking.html
+第 17 章,幂等请求的真实接口示例,https://docs.stripe.com/api/idempotent_requests
+第 17 章,ReAct 论文,https://arxiv.org/abs/2210.03629
+第 17 章,工作流与智能体的工程比较,https://www.anthropic.com/research/building-effective-agents
+第 17 章,MCP 架构说明,https://modelcontextprotocol.io/docs/learn/architecture
+第 18 章,量化加载与计算示例,https://huggingface.co/docs/transformers/en/quantization/bitsandbytes
+第 18 章,KV 缓存原理,https://huggingface.co/docs/transformers/en/cache_explanation
+第 18 章,分组查询注意力原始研究,https://arxiv.org/abs/2305.13245
+第 18 章,PagedAttention 与模型服务研究,https://arxiv.org/abs/2309.06180
+第 18 章,推理性能指标定义,https://docs.nvidia.com/nim/benchmarking/llm/metrics
+第 18 章,LM Studio 入门说明,https://lmstudio.ai/docs/app/basics
+第 19 章,DeepSeek 中文计费表,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/
+第 19 章,GPT-6.3 Astra 接口说明,https://developers.openai.com/api/docs/models/gpt-6.3-astra
+第 19 章,OpenAI 系统卡,https://deploymentsafety.openai.com/gpt-6-3-astra
+第 19 章,发布说明,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+第 19 章,Claude 型号比较表,https://platform.claude.com/docs/en/models/sonnet-5-6/overview
+第 19 章,Neon 说明,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+第 19 章,Helium 说明,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+第 19 章,《Lost in the Middle》长上下文研究,https://arxiv.org/abs/2307.03172
+第 20 章,模型卡的原始提议,https://arxiv.org/abs/1810.03993
+第 20 章,Qwen 团队模型卡,https://huggingface.co/Qwen/Qwen4-35B-A3B
+第 20 章,DeepSeek 原版模型卡,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+第 20 章,更新记录,https://api-docs.deepseek.com/updates/
+第 20 章,1214 版模型卡,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+第 20 章,Kimi K3 模型卡,https://huggingface.co/moonshotai/Kimi-K3
+第 20 章,GLM-5.4 技术说明,https://docs.z.ai/guides/llm/glm-5.4
+第 20 章,循环 Transformer 研究,https://arxiv.org/abs/2611.35712
+第 21 章,模型裁判研究,https://arxiv.org/abs/2306.05685
+第 21 章,SWE-bench 论文,https://arxiv.org/abs/2310.06770
+第 21 章,HELM 论文,https://arxiv.org/abs/2211.09110
+第 22 章,OWASP 关于敏感信息披露的说明,https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/
+第 22 章,中国网信网法律原文,https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm
+第 22 章,《人工智能生成合成内容标识办法》第十条,https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm
+第 22 章,OWASP 提示注入说明,https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+第 22 章,OWASP 关于智能体权限的建议,https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+第 22 章,数据集说明书原论文,https://arxiv.org/abs/1803.09010
+第 22 章,NIST 生成式 AI 风险管理资料,https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+第 23 章,Python 计数工具说明,https://docs.python.org/zh-cn/3/library/collections.html
+第 25 章,DeepSeek 官网,https://www.deepseek.com/
+第 25 章,Luna 接口,https://developers.openai.com/api/docs/models/gpt-6-luna
+第 25 章,Terra 接口,https://developers.openai.com/api/docs/models/gpt-6.1-terra
+第 25 章,Sol 接口,https://developers.openai.com/api/docs/models/gpt-6.2-sol
+第 25 章,Astra 接口,https://developers.openai.com/api/docs/models/gpt-6.3-astra
+第 25 章,ChatGPT,https://chatgpt.com/
+第 25 章,ChatGPT 选择模型说明,https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt
+第 25 章,界面合并与思考档位,https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt
+第 25 章,OpenAI 型号更新记录,https://help.openai.com/en/articles/9624314-model-release-notes
+第 25 章,DeepSeek 计价规则,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/
+第 25 章,开发者入门与发送请求,https://developers.openai.com/api/docs/quickstart
+第 25 章,OpenAI 模型与价格表,https://developers.openai.com/api/docs/models
+第 26 章,Kimi,https://www.kimi.com/
+第 26 章,Kimi 的图片输入与编程能力,https://www.kimi.com/en/blog/kimi-k3-2-flash
+第 26 章,Claude,https://claude.ai/
+第 26 章,文件上传,https://support.claude.com/en/articles/8241126-upload-files-to-claude
+第 26 章,作品功能,https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
+第 26 章,发布与可用范围,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+第 26 章,Haiku 5.5,https://platform.claude.com/docs/en/models/haiku-5-5/overview
+第 26 章,Sonnet 5.6,https://platform.claude.com/docs/en/models/sonnet-5-6/overview
+第 26 章,Opus 5.6,https://platform.claude.com/docs/en/models/opus-5-6/overview
+第 26 章,Fable 5.2,https://platform.claude.com/docs/en/models/fable-5-2/overview
+第 26 章,Claude 上传文档的视觉处理说明,https://support.claude.com/en/articles/8241126-upload-files-to-claude
+第 26 章,API 的 PDF 规则,https://platform.claude.com/docs/en/build-with-claude/pdf-support
+第 26 章,Claude Code 权限模式,https://code.claude.com/docs/en/permission-modes
+第 26 章,Cowork 入口与文件访问,https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork
+第 27 章,Kimi,https://www.kimi.com/
+第 27 章,Kimi 的图像和视频输入,https://www.kimi.com/en/blog/kimi-k3-2-flash
+第 27 章,通义听悟,https://tingwu.aliyun.com/
+第 27 章,Carbon 技术页,https://aistudio.google.com/docs/models/gemini-4-carbon
+第 27 章,Neon 发布说明,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+第 27 章,Helium 发布说明,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+第 27 章,Gemini 开发者型号目录,https://aistudio.google.com/docs/models
+第 27 章,Gemini 网页应用,https://gemini.google.com/
+第 27 章,Google AI Studio,https://aistudio.google.com/
+第 27 章,Gemini 添加文件说明,https://support.google.com/gemini/answer/14903178
+第 27 章,Gemini 视频理解说明,https://aistudio.google.com/docs/video-understanding
+第 27 章,Gemini Live 操作说明,https://support.google.com/gemini/answer/15274899
+第 27 章,实时模型发布说明,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+第 28 章,即梦 AI,https://jimeng.jianying.com/
+第 28 章,百炼图像模型与体验入口,https://help.aliyun.com/zh/model-studio/image-model
+第 28 章,万相 2.7 接口规则,https://help.aliyun.com/zh/model-studio/wan-image-generation-and-editing-api-reference
+第 28 章,ChatGPT,https://chatgpt.com/
+第 28 章,ChatGPT 图像编辑说明,https://help.openai.com/en/articles/11084440-images-in-chatgpt
+第 28 章,Images 2.6 发布说明,https://openai.com/index/introducing-images-2-6/
+第 28 章,Flare 接口,https://developers.openai.com/api/docs/models/gpt-image-2.6-flare
+第 28 章,Sunburst 接口,https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst
+第 28 章,旧型号停用说明,https://developers.openai.com/api/docs/models/chatgpt-image-latest
+第 28 章,Gemini,https://gemini.google.com/
+第 28 章,Gemini 图像功能,https://support.google.com/gemini/answer/14286560
+第 28 章,Nano Banana 2.1,https://aistudio.google.com/docs/models/gemini-nano-banana-2.1
+第 28 章,Nano Banana 3,https://aistudio.google.com/docs/models/gemini-nano-banana-3
+第 29 章,即梦 AI,https://jimeng.jianying.com/
+第 29 章,HappyWan 任务与输入约束,https://help.aliyun.com/zh/model-studio/happywan-guide
+第 29 章,创建、查询与下载流程,https://console.volcengine.com/ark/region%3Acn-beijing/docs/video-generation-tutorial
+第 29 章,方舟视频生成教程,https://console.volcengine.com/ark/region%3Acn-beijing/docs/video-generation-tutorial
+第 29 章,Seedance 2.6 与 2.5 开通及任务规则,https://console.volcengine.com/ark/region%3Acn-beijing/docs/seedance-2-5-and-2-6
+第 29 章,百炼视频模型选择表,https://help.aliyun.com/zh/model-studio/video-generate-edit-model/
+第 29 章,HappyWan 型号说明,https://help.aliyun.com/zh/model-studio/happywan
+第 29 章,Gemini,https://gemini.google.com/
+第 29 章,Gemini 视频功能,https://support.google.com/gemini/answer/16126339
+第 29 章,Google Flow,https://flow.google.com/
+第 29 章,Omni 接口说明,https://aistudio.google.com/docs/models/gemini-omni-flash
+第 29 章,Flow 型号及功能表,https://support.google.com/flow/answer/16352836
+第 30 章,通义听悟,https://tingwu.aliyun.com/
+第 30 章,通义听悟个人入口说明,https://help.aliyun.com/zh/tingwu/product-introduction/
+第 30 章,百炼语音合成选型与音色,https://help.aliyun.com/zh/model-studio/tts-model
+第 30 章,豆包应用功能说明,https://apps.apple.com/cn/app/id6459478672
+第 30 章,OpenAI 语音型号发布说明,https://openai.com/index/introducing-gpt-live-1-2/
+第 30 章,ChatGPT 语音入口,https://help.openai.com/en/articles/20001274-chatgpt-voice
+第 30 章,百炼实时双工模型说明,https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-live
+第 30 章,Google AI Studio 的转写模型入口,https://aistudio.google.com/prompts/new_chat?model=gemini-transcribe-1
+第 30 章,Gemini Transcribe 1 规格,https://aistudio.google.com/docs/models/gemini-transcribe-1
+第 30 章,Gemini Transcribe Live 1 规格,https://aistudio.google.com/docs/models/gemini-transcribe-live-1
+第 30 章,GPT-Transcribe,https://developers.openai.com/api/docs/models/gpt-transcribe
+第 30 章,GPT-Live-Transcribe,https://developers.openai.com/api/docs/models/gpt-live-transcribe
+第 30 章,转写模式和自定义词汇,https://aistudio.google.com/docs/transcribe
+第 31 章,DeepSeek 官网,https://www.deepseek.com/
+第 31 章,DeepSeek R1 项目说明,https://github.com/deepseek-ai/DeepSeek-R1
+第 31 章,模型与价格表,https://api-docs.deepseek.com/zh-cn/quick_start/pricing/
+第 31 章,DeepSeek 更新日志,https://api-docs.deepseek.com/zh-cn/updates/
+第 31 章,文件解析说明,https://api-docs.deepseek.com/zh-cn/guides/document_parsing/
+第 31 章,联网工具,https://api-docs.deepseek.com/zh-cn/guides/web_tools/
+第 31 章,思考模式,https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/
+第 31 章,V4.1-Flash-1214 权重,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+第 32 章,百炼文本生成与视觉理解,https://help.aliyun.com/zh/model-studio/text-generation-model/
+第 32 章,QwenCloud 模型发布记录,https://docs.qwencloud.com/changelog/models
+第 32 章,百炼 Qwen4-Max 说明,https://help.aliyun.com/zh/model-studio/qwen4-max
+第 32 章,Qwen3.8-Omni-Flash 能力表,https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash
+第 32 章,千问网页版,https://www.qianwen.com/
+第 32 章,WPS 分列说明,https://www.wps.cn/learning/room/d/329772
+第 32 章,SUMIFS 函数说明,https://support.microsoft.com/zh-cn/excel/functions/sumifs-function
+第 32 章,Qwen4-35B-A3B 权重与运行说明,https://huggingface.co/Qwen/Qwen4-35B-A3B
+第 33 章,K3.1 Pro 使用与价格说明,https://www.kimi.com/resources/kimi-k3-1-pro-pricing
+第 33 章,K3.1 Pro 模型卡,https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+第 33 章,K3.2 Flash 技术公告,https://www.kimi.com/en/blog/kimi-k3-2-flash
+第 33 章,个人入口与开放计划,https://www.kimi.com/resources/kimi-k3-2-flash-pricing
+第 33 章,方舟企业版上架公告,https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-enterprise-model-release
+第 33 章,Kimi 网页版,https://www.kimi.com/
+第 33 章,PPT 用户指南,https://www.kimi.com/academy/slides-intro
+第 33 章,各端入口说明,https://www.kimi.com/help/ppt/ppt-troubleshooting
+第 33 章,WPS 演讲者备注说明,https://www.wps.cn/learning/room/d/329874
+第 33 章,Kimi API 选型与限制,https://www.kimi.com/help/kimi-api/api-model-selection
+第 34 章,GLM-5.3 文档,https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3
+第 34 章,GLM-5.3-Flash 与 FlashX,https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash
+第 34 章,GLM-5.4 文档,https://docs.bigmodel.cn/cn/guide/models/glm-5.4
+第 34 章,智谱模型与产品发布记录,https://docs.bigmodel.cn/cn/update/new-releases
+第 34 章,智谱的视觉编程案例,https://www.zhipuai.cn/zh/news/164
+第 34 章,智谱清言,https://chatglm.cn/
+第 34 章,Z.ai 对话页,https://chat.z.ai/
+第 34 章,微软文件扩展名说明,https://support.microsoft.com/zh-cn/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows
+第 34 章,浏览器数字输入说明,https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/valueAsNumber
+第 34 章,整数判断说明,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isInteger
+第 35 章,MiniMax 模型发布记录,https://platform.minimax.io/docs/release-notes/models
+第 35 章,语言模型接入与比较,https://platform.minimax.io/docs/guides/text-generation
+第 35 章,图像、视频与语音型号总表,https://platform.minimax.io/docs/guides/models-intro
+第 35 章,MiniMax 中文官网,https://www.minimax.cn/
+第 35 章,中文语音合成页面,https://platform.minimax.cn/audio/text-to-speech
+第 35 章,MiniMax 国内接口定价,https://platform.minimax.cn/docs/pricing/overview
+第 35 章,MiniMax Code,https://code.minimax.io/
+第 35 章,海螺 AI,https://hailuoai.video/
+第 35 章,MiniMax Audio,https://www.minimax.io/audio
+第 35 章,H3 视频任务参数,https://platform.minimax.io/docs/api-reference/video-generation-v2-create
+第 35 章,MiniMax 文字转语音接口,https://platform.minimax.io/docs/api-reference/speech-t2a-http
+第 35 章,视频输入与抽帧说明,https://platform.minimax.io/docs/api-reference/text-anthropic-api
+第 36 章,豆包网页版,https://www.doubao.com/chat/
+第 36 章,火山引擎发布会综述,https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh
+第 36 章,方舟 Agent Plan 个人版规格,https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-personal-plan-overview
+第 36 章,套餐上架公告,https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-enterprise-model-release
+第 36 章,Seed 2.2 Turbo 接口说明,https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh
+第 37 章,Gemma 4 模型卡,https://gemma.ai/models/gemma-4/model-card/
+第 37 章,千问视觉模型下载规格,https://ollama.com/library/qwen3-vl:2b
+第 37 章,Ollama 的 Gemma 4 打包列表,https://ollama.com/library/gemma4
+第 37 章,Ollama 快速入门,https://docs.ollama.com/quickstart
+第 37 章,Windows 安装要求,https://docs.ollama.com/windows
+第 37 章,交互对话,https://github.com/ollama/ollama/blob/main/cmd/interactive.go
+第 37 章,命令说明,https://docs.ollama.com/cli
+第 37 章,命令行附图,https://docs.ollama.com/cli
+第 37 章,PowerShell 路径检查,https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.management/test-path
+第 37 章,本地与云功能说明,https://docs.ollama.com/faq
+第 38 章,Qwen3 嵌入模型卡,https://huggingface.co/Qwen/Qwen3-Embedding-0.6B
+第 38 章,Qwen3 重排模型卡与示范代码,https://huggingface.co/Qwen/Qwen3-Reranker-0.6B
+第 38 章,阿里云文档相关性打分示例,https://help.aliyun.com/zh/open-search/ai-search-open-platform/ranker-api-details
+第 38 章,Gemini Embedding 2 接口说明,https://ai.google.dev/gemini-api/docs/embeddings
+第 38 章,采样说明,https://ai.google.dev/gemini-api/docs/embeddings#supported-modalities
+第 39 章,《2024 年文化和旅游发展统计公报》,https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202505/t20250530_960335.html
+第 39 章,百炼的千问深入研究,https://help.aliyun.com/zh/model-studio/model-qwen-deep-research
+第 39 章,ChatGPT 深度研究使用说明,https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt
+第 39 章,Google 深度研究发布说明,https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-Generation-gemini-deep-research/
+第 39 章,接口与版本,https://ai.google.dev/gemini-api/docs/deep-research
+第 39 章,论文摘要,https://arxiv.org/abs/2302.06590
+第 39 章,Peng 等，2023，正文第 5 页 Results,https://arxiv.org/pdf/2302.06590#page=5
+第 39 章,Becker 等，2025，摘要,https://arxiv.org/abs/2507.09089
+第 39 章,METR 对后续研究的说明,https://metr.org/blog/2026-02-24-uplift-update/
+第 39 章,NBER 工作论文,https://www.nber.org/papers/w31161
+第 39 章,期刊论文,https://academic.oup.com/qje/article/140/2/889/7990658
+第 40 章,TRAE 智能体说明,https://docs.trae.cn/ide_agent-overview
+第 40 章,Codex CLI 使用说明,https://developers.openai.com/codex/cli/
+第 40 章,Claude Code 概览,https://code.claude.com/docs/en/overview
+第 40 章,GitHub Copilot 仓库工作方式,https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github
+第 41 章,TraeWork 的浏览器控制,https://docs.trae.cn/work_browser-use
+第 41 章,OpenAI 电脑操作说明,https://developers.openai.com/api/docs/guides/tools-computer-use/
+第 41 章,Claude 电脑工具,https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
+第 41 章,Gemini 电脑工具,https://ai.google.dev/gemini-api/docs/computer-use
+第 43 章,Windows 中文安装指南,https://docs.python.org/zh-cn/3/using/windows.html
+第 43 章,切换文件夹,https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.management/set-location?view=powershell-7.5
+第 43 章,命令行参数,https://docs.python.org/zh-cn/3/using/cmdline.html
+第 43 章,Python 官方下载页,https://www.python.org/downloads/
+第 43 章,IDLE 中文说明,https://docs.python.org/zh-cn/3/library/idle.html
+第 43 章,Python 数学函数,https://docs.python.org/zh-cn/3/library/math.html
+第 43 章,二元交叉熵等价公式,https://www.tensorflow.org/api_docs/python/tf/nn/sigmoid_cross_entropy_with_logits
+第 43 章,《深度学习》第 6 章关于二分类输出单元的说明,https://www.deeplearningbook.org/contents/mlp.html
+第 44 章,字符序列与文本特征的背景资料,https://scikit-learn.org/stable/modules/feature_extraction.html
+第 44 章,WPS 导入数据说明,https://www.wps.cn/learning/room/d/284021
+第 45 章,Ollama 对话接口,https://docs.ollama.com/api/chat
+第 45 章,Python 的 JSON 读写说明,https://docs.python.org/zh-cn/3/library/json.html
+第 45 章,结构化输出说明,https://docs.ollama.com/capabilities/structured-outputs
+第 45 章,接口错误说明,https://docs.ollama.com/api/errors
+第 46 章,LoRA 原始研究,https://arxiv.org/abs/2106.09685
+第 46 章,模型卡,https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+第 46 章,MLX LM 软件包,https://pypi.org/project/mlx-lm/
+第 46 章,训练工具说明,https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md
+第 46 章,训练参数实现,https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/lora.py
+第 46 章,生成参数实现,https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/generate.py
+第 47 章,豆包应用介绍,https://apps.apple.com/cn/app/id6459478672
+第 47 章,豆包视频通话原理与演示,https://developer.volcengine.com/articles/7681522332157870089
+第 47 章,豆包隐私政策,https://www.doubao.com/legal/privacy
+第 47 章,可用地区,https://support.google.com/gemini/answer/14579026?hl=zh-Hans
+第 47 章,Android 版 Live 使用条件,https://support.google.com/gemini/answer/15274899?co=GENIE.Platform%3DAndroid&hl=zh-Hans
+第 47 章,上传照片,https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid&hl=zh-Hans
+第 47 章,历史记录与训练开关,https://support.google.com/gemini/answer/13278892?co=GENIE.Platform%3DAndroid&hl=zh-Hans
+第 47 章,隐私说明,https://support.google.com/gemini/answer/13594961?hl=zh-Hans
+第 47 章,Android 版 Gemini Live,https://support.google.com/gemini/answer/15274899?co=GENIE.Platform%3DAndroid&hl=zh-Hans
+附录,DeepSeek,https://chat.deepseek.com/
+附录,千问,https://www.qianwen.com/
+附录,豆包,https://www.doubao.com/
+附录,Kimi,https://www.kimi.com/
+附录,线性回归,https://zh.d2l.ai/chapter_linear-networks/linear-regression.html
+附录,泛化,https://zh.d2l.ai/chapter_multilayer-perceptrons/underfit-overfit.html
+附录,反向传播,https://zh.d2l.ai/chapter_multilayer-perceptrons/backprop.html
+附录,图像卷积,https://zh.d2l.ai/chapter_convolutional-neural-networks/conv-layer.html
+附录,词嵌入,https://zh.d2l.ai/chapter_natural-language-processing-pretraining/word2vec.html
+附录,语言模型,https://zh.d2l.ai/chapter_recurrent-neural-networks/language-models-and-dataset.html
+附录,Transformer 块,https://zh.d2l.ai/chapter_attention-mechanisms/transformer.html
+附录,《深入理解 AI Agent》,https://github.com/bojieli/ai-agent-book
+附录,《深入理解 AI Infra》,https://github.com/bojieli/ai-infra-book
+附录,案例的修订记录,https://github.com/bojieli/ai-infra-book/commit/0e3abcd1c06a8cf0a036238a86264d1e75da38a2

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<meta name="viewport"
+ content="width=device-width,initial-scale=1">
+<title>照片留边</title>
+<style>
+body{max-width:24em;margin:auto;padding:1em}
+label,input{display:block;margin:.6em 0}
+input{font:inherit;width:90%;padding:.4em}
+</style>
+<h1>照片留边</h1>
+<p>全部尺寸用毫米</p>
+<label>衬纸宽<input type=number value=200></label>
+<label>衬纸高<input type=number value=260></label>
+<label>照片宽<input type=number value=150></label>
+<label>照片高<input type=number value=200></label>
+<output></output>
+<script>
+const box = document.querySelector("output")
+const fields = [...document.querySelectorAll("input")]
+function calc(){
+  const nums = fields.map(t => t.valueAsNumber)
+  const ok = nums.every(v =>
+    Number.isInteger(v) && v >= 1 && v <= 5000)
+  if (!ok) {
+    box.textContent = "请填全 1 到 5000 的整数"
+    return
+  }
+  const [w,h,x,y] = nums
+  const bad = []
+  if (x>w) bad.push("宽超 " + (x-w))
+  if (y>h) bad.push("高超 " + (y-h))
+  box.textContent = bad.length
+    ? bad.join("，") + "（毫米）"
+    : "左右各 " + (w-x)/2 +
+      "，上下各 " + (h-y)/2 + "（毫米）"
+}
+document.addEventListener("input",calc)
+calc()
+</script>
+</html>

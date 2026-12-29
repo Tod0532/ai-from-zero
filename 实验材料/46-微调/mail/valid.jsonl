@@ -1,0 +1,3 @@
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。三本完整纸质小说"}, {"role": "assistant", "content": "A"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。一袋旧书没数过，符合要求吗"}, {"role": "assistant", "content": "B"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。台阶这里轮椅过不去"}, {"role": "assistant", "content": "C"}]}

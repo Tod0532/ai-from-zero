@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>桌牌核对 · 从零读懂 AI 第 26 章</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#102d42;background:#f6f6ef;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:clamp(24px,6vh,68px) 24px 48px}
+header{border-top:3px solid #12334a;padding-top:15px}
+header div,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header div{font-size:14px;font-weight:600;color:#146c66}
+h1{font-size:clamp(30px,4vw,40px);margin:12px 0 2px;line-height:1.4;letter-spacing:.04em}
+h2,label{margin:0;display:block;font-size:19px;font-weight:650}
+p{margin:4px 0 0}
+.work{display:grid;grid-template-columns:1.45fr 1fr;gap:22px;margin-top:22px;align-items:start}
+section,aside{min-width:0;background:#fff;border:1px solid #dae1dd;padding:23px;border-radius:14px}
+.hint,footer{font-size:14px;color:#4b6169}
+.choices{display:flex;gap:7px;margin:16px 0 12px}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:7px;padding:7px 12px;border:1px solid #aecac6;background:#fff;color:#14625e;font-weight:600}
+button:hover{background:#eff8f5}
+button:focus-visible,textarea:focus{outline:3px solid #cf8b38;outline-offset:3px}
+.choices button{font-size:15px;flex:1;white-space:nowrap;padding:7px 3px}
+.choices button[aria-pressed=true]{border-color:#126a64;background:#e1f3ee}
+textarea{display:block;resize:vertical;width:100%;border:1px solid #a7beba;border-radius:7px;padding:10px 12px;font:17px/1.65 ui-monospace,"SFMono-Regular",Consolas,monospace;min-height:100px;overflow-wrap:anywhere;background:#fbfcfa}
+.tools{display:flex;gap:10px;margin:13px 0 19px}
+#check{flex:1;color:white;background:#116962;border-color:transparent}
+#check:hover{background:#0b514c}
+#clear{padding-inline:20px}
+#result{padding-top:14px;border-top:1px solid #d8e3df}
+#state{font-size:15px;background:#e8eded;color:#395556;font-weight:650;padding:3px 12px;border-radius:5px}
+#state[data-kind=bad]{background:#ffede4;color:#a03313}
+#state[data-kind=good]{background:#def3ec;color:#085f55}
+dl{margin:8px 0 0}dl div{display:flex;gap:10px;padding:7px 0;border-top:1px solid #edf0ef}
+dt{color:#465f68;flex:0 0 84px}
+dd{margin:0;flex:1;text-align:right;overflow-wrap:anywhere;font-weight:550}
+dd.bad{color:#ac3515}
+#map{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0;margin:17px 0}
+li{min-width:0;border-radius:6px;background:#e9f4f1;color:#125f5a;text-align:center;border:1px solid transparent;padding:5px 0 6px;font-weight:700;font-size:20px;line-height:1.35}
+li span{display:block;font-size:12px;font-weight:500}
+li.off,li.idle{color:#516468;background:#f1f2f0}
+li.off{border:1px dashed #acb8b7}
+li.error{background:#ffede4;color:#9b3315;border-color:#f4cab4}
+details{margin-top:10px;color:#345458;font-size:14px}
+summary{cursor:pointer;font-weight:600;padding:6px 0;color:#116962}
+footer{margin-top:18px;line-height:1.75}
+@media(max-width:730px){main{max-width:540px;padding:20px 14px 32px}.work{grid-template-columns:1fr;margin-top:16px;gap:14px}section,aside{padding:16px}header div,.hint,footer{font-size:13px}.choices{margin:12px 0 9px;gap:5px}.choices button{font-size:14px}h2,label{font-size:18px}dt{flex-basis:85px}textarea{font-size:16px;padding:9px}.tools{margin-bottom:14px}dl div{padding:6px 0}}
+@media(max-width:355px){.choices button{font-size:13px}header div{font-size:12px}section,aside{padding:12px}main{padding-inline:10px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span>从零读懂 AI　/　第 26 章</span><span>河岸书店</span></div>
+<h1>桌牌核对</h1>
+<p>01 至 24 号，每号一块。去掉禁用的 04 和 12，应该收到 <strong>22 块</strong>。</p>
+</header>
+<div class="work">
+<section aria-label="清单与核对结果">
+<label for="labels">收到的桌牌</label>
+<p id="instructions" class="hint">用英文逗号分隔两位编号。载入样例会替换清单。</p>
+<div class="choices" role="group" aria-label="载入样例并核对">
+<button type="button" data-sample="0">样例一 · 重印</button>
+<button type="button" data-sample="1">样例二 · 齐全</button>
+<button type="button" data-sample="2">样例三 · 缺零</button>
+</div>
+<textarea id="labels" rows="3" spellcheck="false" autocorrect="off" autocomplete="off" aria-describedby="instructions" placeholder="例如 01,02,03,05"></textarea>
+<div class="tools"><button type="button" id="check">核对桌牌</button><button type="button" id="clear">清空</button></div>
+<div id="result" aria-live="polite" aria-atomic="true">
+<div class="bar"><h2>核对结果</h2><span id="state">尚未录入</span></div>
+<dl>
+<div><dt>实际总块数</dt><dd id="total"></dd></div>
+<div><dt>漏印号</dt><dd id="missing"></dd></div>
+<div><dt>禁用号</dt><dd id="banned"></dd></div>
+<div><dt>重复号</dt><dd id="repeated"></dd></div>
+<div><dt>格式错误</dt><dd id="invalid"></dd></div>
+</dl>
+</div>
+<details><summary>怎么计数？</summary>
+<p>每个非空项算一块，包括重复、禁用和格式写错的桌牌。空项不计块数，但要报格式错误。去掉每项首尾空白后，只有 01 至 24 的两位数字才算有效编号。写成 8 不会自动改成 08。</p>
+<p>输入顺序始终保留。错误项的位置从 1 开始计算，漏印号按场地编号排列。</p>
+</details>
+</section>
+<aside aria-labelledby="mapname">
+<h2 id="mapname">场地平面图</h2>
+<p class="hint">08 号已恢复使用。对照位置找出问题桌牌。</p>
+<ol id="map" aria-label="各位置收到的桌牌数量"></ol>
+<p class="hint">试一试，把第二个 21 改成 22，再把 08 改成 04。两次清单的总数相同，核对结果会有什么变化？</p>
+</aside>
+</div>
+<footer>本页可离线使用，所有核对都在当前浏览器内完成。样例和清单不会上传。</footer>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const input = byId('labels');
+const buttons = [...document.querySelectorAll('[data-sample]')];
+const numbers = Array.from({length:24}, (_,i) => String(i+1).padStart(2,'0'));
+const blocked = new Set(['04','12']);
+const required = numbers.filter(id => !blocked.has(id));
+const samples = [
+  required.map(n => n === '22' ? '21' : n),
+  required.slice(),
+  required.map(n => n === '08' ? '8' : n)
+].map(row => [row.slice(0,8), row.slice(8,15), row.slice(15)].map(line => line.join(',')).join(',\n'));
+function inspect(raw) {
+  const fields = raw.trim() ? raw.split(',').map(s => s.trim()) : [];
+  const counts = new Map();
+  const errors = [];
+  let total = 0;
+  fields.forEach((value, i) => {
+    if (value) total++;
+    if (!numbers.includes(value)) {
+      errors.push('第 ' + (i+1) + ' 项' + (value ? '「' + value + '」' : '为空'));
+    } else {
+      counts.set(value, (counts.get(value) || 0) + 1);
+    }
+  });
+  const missing = required.filter(n => !counts.has(n));
+  const banned = [...counts.keys()].filter(n => blocked.has(n));
+  const repeats = [...counts].filter(([,num]) => num > 1).map(([n,num]) => n + '（' + num + ' 次）');
+  const ok = total === required.length && !missing.length && !banned.length && !repeats.length && !errors.length;
+  return {empty:!fields.length,total,counts,missing,banned,repeats,errors,ok};
+}
+function render() {
+  const r = inspect(input.value);
+  buttons.forEach((btn,i) => btn.setAttribute('aria-pressed',String(input.value === samples[i])));
+  byId('state').textContent = r.empty ? '尚未录入' : r.ok ? '通过' : '未通过';
+  byId('state').dataset.kind = r.empty ? '' : r.ok ? 'good' : 'bad';
+  byId('total').textContent = r.total + ' 块';
+  byId('total').classList.toggle('bad', !r.empty && r.total !== required.length);
+  for (const [id,items] of Object.entries({missing:r.missing,banned:r.banned,repeated:r.repeats,invalid:r.errors})) {
+    byId(id).textContent = r.empty ? '待核对' : items.join('、') || '无';
+    byId(id).classList.toggle('bad', !r.empty && !!items.length);
+  }
+  const map = byId('map');
+  map.textContent = '';
+  numbers.forEach(n => {
+    const count = r.counts.get(n) || 0;
+    const li = document.createElement('li');
+    const label = document.createElement('span');
+    li.textContent = n;
+    if (blocked.has(n)) {
+      li.className = count ? 'error' : 'off';
+      label.textContent = count ? '禁用 ' + count + ' 块' : '禁用';
+    } else if (r.empty) {
+      li.className = 'idle';
+      label.textContent = '待核对';
+    } else {
+      li.className = count === 1 ? '' : 'error';
+      label.textContent = count ? count + ' 块' : '漏印';
+    }
+    li.append(label);
+    map.append(li);
+  });
+}
+function load(i) {
+  input.value = samples[i];
+  render();
+}
+buttons.forEach((btn,i) => btn.addEventListener('click', () => load(i)));
+byId('check').addEventListener('click', render);
+byId('clear').addEventListener('click', () => {
+  input.value = '';
+  render();
+  input.focus();
+});
+input.addEventListener('input', render);
+load(0);
+</script>
+</body>
+</html>

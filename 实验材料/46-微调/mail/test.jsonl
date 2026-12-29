@@ -1,0 +1,3 @@
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。一人四本完整纸质书"}, {"role": "assistant", "content": "A"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。我的书不知道有没有缺页"}, {"role": "assistant", "content": "B"}]}
+{"messages": [{"role": "user", "content": "来信分类。直接答A，追问B，转现场C。只写字母。门口施工，需要绕路吗"}, {"role": "assistant", "content": "C"}]}
